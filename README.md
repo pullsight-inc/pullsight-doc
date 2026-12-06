@@ -12,7 +12,7 @@ Images:
 | `ghcr.io/pullsight-inc/pullsight-api` | API and review worker |
 | `ghcr.io/pullsight-inc/pullsight-web` | Web dashboard |
 
-GHCR is the registry to install from. A release may also mirror the same tag and digest to `docker.io/pullsight-inc`. The images are MIT-licensed.
+GHCR is the registry to install from. A release may also mirror the same tag and digest to `docker.io/pullsight-inc`. Future releases are distributed under the Pullsight License included with each release. Previously published artifacts remain under the MIT License distributed with those versions.
 
 ## Requirements
 
@@ -283,4 +283,4 @@ cosign verify \
 
 ## License
 
-MIT License.
+Future Pullsight releases are distributed under the Pullsight License included with each release. Previously published artifacts remain under the MIT License distributed with those versions.
